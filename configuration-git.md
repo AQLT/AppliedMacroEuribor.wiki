@@ -36,7 +36,7 @@ $ git config --global user.name
 ```
 $ git config --global user.email "your_email@example.com"
 ```
-4. Pour éviter d'avoir à tout le temps taper son mot de passe on va aussi générer une clef SSH que l'on va ajouter à son compte GitHub : dans RStudio, *Tools -> Global Options -> Git/SVN* -> *Create RSA Key*. Laisser RStudio le créer à l'endroit par défaut avec son nom par défaut. Ensuite, au même endroit cliquer sur *View public key* et copier le contenu, aller sur son compte GitHub, sur les [paramètres](https://github.com/settings/profile), ensuite [clef SSH](https://github.com/settings/ssh), ajouter une clef SSH et coller le contenu.  
+3. Pour éviter d'avoir à tout le temps taper son mot de passe on va aussi générer une clef SSH que l'on va ajouter à son compte GitHub : dans RStudio, *Tools -> Global Options -> Git/SVN* -> *Create RSA Key*. Laisser RStudio le créer à l'endroit par défaut avec son nom par défaut. Ensuite, au même endroit cliquer sur *View public key* et copier le contenu, aller sur son compte GitHub, sur les [paramètres](https://github.com/settings/profile), ensuite [clef SSH](https://github.com/settings/ssh), ajouter une clef SSH et coller le contenu.  
 Cette étape n'est à faire qu'une fois.
 
 Je ne me souviens plus si cette partie est utile : pour vérifier que la configuration marche bien vous pouvez taper le code suivant (sans les premier `$`) (les réponses devraient être différentes): 
